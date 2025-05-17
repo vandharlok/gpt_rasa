@@ -1,0 +1,37 @@
+version: "3.1"
+
+rules:
+
+- rule: Regra para confirmar se quer remarcar consulta
+  steps:
+  - intent: remarcar_consulta
+  - action: modify_event_form
+  - active_loop: modify_event_form
+
+
+- rule: Regra para confirmar se quer cancelar consulta
+  steps:
+  - intent: cancelar_consulta
+  - action: delete_event_form
+  - active_loop: delete_event_form
+
+- rule: checar dias livres
+  steps:
+  - intent: perguntar_dias_livres
+  - action: action_find_free_slots
+  - slot_was_set:
+    - free_slots
+  wait_for_user_input: False
+
+
+
+- rule: pede por receita
+  steps:
+  - intent: solicitar_receita
+  - action: action_ticket_receita
+
+- rule: pede por receita
+  steps:
+  - intent: preco_consulta
+  - action: action_chama_gpt
+

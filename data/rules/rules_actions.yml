@@ -1,0 +1,72 @@
+version: "3.1"
+
+rules:
+
+
+- rule: falar com atendente
+  steps:
+  - intent: transferir_atendente
+  - action: action_transferir_atendente
+
+
+- rule: Confirmando a consulta
+  steps:
+  - intent: confirmando_consulta
+  - action: confirm_event_form
+  - active_loop: confirm_event_form
+
+
+
+
+- rule: Implementation of the Two-Stage-Fallback
+  steps:
+  - intent: chama_gpt
+  - action: action_chama_gpt
+
+
+
+
+- rule: Implementation of the Two-Stage-Fallback
+  steps:
+  - intent: nlu_fallback
+  - action: action_chama_gpt
+
+
+
+- rule: Example of an unhappy path
+  condition:
+  - active_loop: event_form
+  steps:
+  - intent: perguntar_dias_livres
+  - action: action_find_free_slots
+  - slot_was_set:
+    - free_slots
+  - action: event_form
+  - active_loop: event_form
+
+
+
+- rule: Example of an unhappy path
+  condition:
+  - active_loop: modify_event_form
+  steps:
+  - intent: perguntar_dias_livres
+  - action: action_find_free_slots
+  - slot_was_set:
+    - free_slots
+  - action: modify_event_form
+  - active_loop: modify_event_form
+
+
+- rule: Example of an unhappy path
+  condition:
+  - active_loop: event_form
+  steps:
+  - intent: chama_gpt
+  - action: action_custom_fallback
+  - action: event_form
+  - active_loop: event_form
+
+
+
+

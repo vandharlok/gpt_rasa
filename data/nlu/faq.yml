@@ -1,0 +1,470 @@
+version: "3.1"
+nlu:
+
+
+  
+  - intent: preco_consulta
+    examples: |
+      - Qual o preço da consulta com psicólogo?
+      - Quanto custa uma consulta com psiquiatra?
+      - Quanto é a consulta de psicologia na clínica?
+      - Qual o valor da consulta de psiquiatria?
+      - Qual é o preço de uma consulta com psicólogo na nossa clínica?
+      - Qual o valor das consultas com psicólogos?
+      - Preço da consulta com psiquiatra?
+      - Quanto custa uma consulta de psicologia?
+      - Tem consultas com psiquiatra? Qual o preço?
+      - Quanto custa uma consulta na clínica com psicólogo?
+      - Você pode me informar o valor da consulta com psiquiatra?
+      - O preço da consulta com psicólogo é quanto?
+      - Qual o valor das consultas com psiquiatras na clínica?
+      - Como posso saber o valor das consultas de psicologia?
+      - Quanto é o valor das consultas com psicólogos e psiquiatras?
+      - Quanto custa o atendimento com psiquiatra?
+      - Qual é o valor de uma consulta com psicólogo?
+      - O valor da consulta com psiquiatra é quanto?
+      - Quanto custa uma consulta de psiquiatra na clínica?
+      - Qual o preço de uma consulta de psicologia?
+      - Qual é o custo de uma consulta de psiquiatra?
+      - Quanto está a consulta com psicólogo?
+      - Quanto custa a consulta com psicólogo?
+      - Qual o valor de uma consulta com psiquiatra?
+      - Quanto custa para consultar com um psicólogo?
+      - Quanto você cobra pelas consultas de psiquiatra?
+      - Qual é o valor da consulta com psicólogo e psiquiatra?
+      - O preço da consulta de psiquiatra é fixo ou varia?
+      - Quais são os preços das consultas de psicólogos?
+      - Qual o preço da consulta com um especialista em psiquiatria?
+      - Qual o valor da consulta de psicologia?
+      - Quanto custa uma consulta com psiquiatra em média?
+      - Qual é o valor cobrado para consultas de psicólogos?
+      - O preço da consulta de psiquiatra pode mudar?
+      - Qual o custo de uma consulta de psicologia na clínica?
+      - Como funciona o preço das consultas de psiquiatra?
+      - Qual o preço de uma consulta com psicoterapeuta?
+      - Quanto custa para ser atendido por um psiquiatra?
+      - Quais são os valores das consultas com psicólogos e psiquiatras?
+      - Tem alguma tabela de preços para consultas com psicólogos e psiquiatras?
+      - Quais os preços dos atendimentos psicológicos e psiquiátricos?
+      - Qual o preço médio das consultas na clínica?
+      - Os preços das consultas com psicólogos são fixos?
+      - Quanto custa uma consulta com psicólogo ou psiquiatra na clínica?
+      - Qual o valor para fazer uma consulta com psiquiatra ou psicólogo?
+      - Eu posso saber o preço das consultas de psiquiatra?
+      - Qual é a consulta mais cara, psicologia ou psiquiatria?
+      - O valor das consultas com psiquiatra é mais alto que com psicólogo?
+      - Qual o preço da consulta com psicólogo?
+      - Quanto custa uma consulta com psiquiatra?
+      - Qual o valor da consulta de psicologia?
+      - Qual o preço da consulta de psiquiatria?
+      - Quanto custa a consulta com psicólogo?
+      - Qual o valor da consulta com psiquiatra?
+      - Quanto custa a consulta de psiquiatria?
+      - Qual o valor da consulta com psicólogos?
+      - Quanto custa para consultar um psiquiatra?
+      - Qual o valor de uma consulta com psicólogo?
+      - Qual o valor de uma consulta com psiquiatra?
+      - Quanto custa a consulta com psiquiatra?
+      - Qual é o preço das consultas com psicólogos?
+      - Qual é o preço da consulta com psiquiatra?
+      - Quanto custa para consultar um psicólogo?
+      - Qual o preço de uma consulta com psiquiatra?
+      - Qual é o valor da consulta com psicólogos?
+      - Quanto é o preço da consulta com psiquiatra?
+      - Quanto custa uma consulta com psicólogo?
+      - Qual o preço da consulta com psiquiatra?
+      - Qual é o valor das consultas com psicólogos?
+      - Quanto custa uma consulta com psiquiatra?
+      - Quanto custa a consulta de psicologia?
+      - Qual é o valor das consultas de psiquiatra?
+      - Quanto custa a consulta com psicólogos?
+      - Qual o valor da consulta com psiquiatras?
+      - Qual o valor da consulta com psicoterapeuta?
+      - Qual o preço de uma consulta com psiquiatra?
+      - Quanto custa uma consulta com um psiquiatra?
+      - Quanto custa uma consulta com psicólogos?
+      - Qual o preço de consulta com psicólogo?
+      - Qual o preço de uma consulta com psiquiatra?
+      - Qual é o valor da consulta com psicoterapeuta?
+      - Quanto custa a consulta com psiquiatra?
+      - Quanto custa uma consulta de psicoterapia?
+      - Quanto custa uma consulta com psiquiatra?
+      - Qual o valor de uma consulta com psiquiatra?
+      - Quanto custa uma consulta com psiquiatra?
+      - Quanto custa a consulta de psiquiatria?
+      - Qual é o preço de uma consulta com psiquiatra?
+      - Quanto custa uma consulta de psiquiatra?
+      - Quanto custa uma consulta com médico psiquiatra?
+      - Qual o valor da consulta com um psiquiatra?
+      - Quanto custa a consulta com psiquiatra?
+      - Qual o valor de uma consulta de psicologia?
+      - Qual o preço de uma consulta com psiquiatra?
+      - Qual o valor das consultas com psiquiatra?
+      - Quanto custa a consulta de psiquiatra?
+      - Quanto custa para ser atendido por um psicólogo?
+      - Quanto custa para ser atendido por um psiquiatra?
+      - Quanto custa a consulta com psicoterapeuta?
+      - Qual o valor de uma consulta com um psicólogo?
+      - Quanto custa a consulta de psicoterapia?
+      - Qual o preço de uma consulta com psiquiatra?
+      - Qual o preço da consulta com psicoterapeuta?
+      - Qual o preço para consulta com psiquiatra?
+      - Qual o preço para consulta com psicólogo?
+      - Quanto custa para consultar com um psiquiatra?
+      - Qual o valor da consulta com psiquiatra?
+      - Quanto custa a consulta com um psiquiatra?
+      - Qual é o valor da consulta de psicologia?
+      - Quanto custa a consulta de psicologia?
+      - Qual o valor de uma consulta com psicólogos?
+      - Qual é o preço para uma consulta de psiquiatra?
+      - Qual o valor para uma consulta com psicólogo?
+      - Qual é o preço de consulta de psicologia?
+      - Qual é o preço da consulta com psicólogo?
+      - Quanto custa uma consulta com psiquiatra?
+      - Qual é o preço de uma consulta de psicologia?
+      - Quanto custa uma consulta com psicólogo ou psiquiatra?
+      - Qual o valor da consulta de psiquiatria?
+      - Quanto custa para um psiquiatra atendê-lo?
+      - Qual o valor da consulta com psiquiatra?
+      - Quanto custa uma consulta com psiquiatra ou psicólogo?
+      - Quanto custa para ser atendido por psicólogo?
+      - Quanto é a consulta com psicólogo?
+      - Qual o valor para a consulta com psiquiatra?
+      - Quanto custa para consultar um psicólogo?
+      - Qual o preço das consultas de psiquiatra?
+      - Quanto custa a consulta com psicólogo?
+      - Quanto é a consulta com psiquiatra?
+      - Quanto custa uma consulta com psiquiatra?
+      - Quanto é o valor de consulta com psiquiatra?
+      - Qual o valor da consulta de psiquiatra?
+      - Qual o preço da consulta com psicólogos?
+      - Quanto custa para consultar com psicoterapeuta?
+      - Quanto custa uma consulta de psiquiatra?
+      - Qual o valor de uma consulta com psicólogo?
+
+
+  - intent: chama_gpt
+    examples: |
+      - Olá
+      - Oi
+      - Bom dia
+      - Boa tarde
+      - Boa noite
+      - E aí?
+      - Tudo bem?
+      - Como vai?
+      - Oi, tudo bom?
+      - Opa, tudo bem?
+      - Fala aí
+      - E aí, beleza?
+      - Oiê
+      - Opa, beleza?
+      - Tudo tranquilo?
+      - Tudo certo?
+      - E aí, tudo beleza?
+      - Fala, tudo bem?
+      - Como cê tá?
+      - Tudo jóia?
+      - Tudo em paz?
+      - Como vão as coisas?
+      - E aí, como cê tá?
+      - E aí, firmeza?
+      - Tudo numa boa?
+      - Oi, tudo suave?
+      - E aí, na boa?
+      - Fala, tudo tranquilo?
+      - vanderson augusto ferreira da rosa
+      - junior de souza camastro
+      - julia almeida de lima
+      - eliedina jales da rosa
+      - jose carlos ferreira
+      - jose matheus lima
+      - matheus de sampaio
+      - julia de souza
+      - lucas pedro
+      - souza felipe
+      - Maria Oliveira
+      - Pedro Costa
+      - Ana Souza
+      - Lucas Ferreira
+      - Carla Lima
+      - Rafael Martins
+      - Juliana Alves
+      - Tiago Mendes
+      - Gabriela Rocha
+      - Eduardo Barbosa
+      - Fernanda Correia
+      - Bruno Santos
+      - Daniela Cardoso
+      - joao.silva@example.com
+      - maria.oliveira@example.com
+      - pedro.costa@example.com
+      - ana.souza@example.com
+      - lucas.ferreira@example.com
+      - carla.lima@example.com
+      - rafael.martins@example.com
+      - juliana.alves@example.com
+      - tiago.mendes@example.com
+      - gabriela.rocha@example.com
+      - eduardo.barbosa@example.com
+      - fernanda.correia@example.com
+      - bruno.santos@example.com
+      - daniela.cardoso@example.com
+      - marcos.pereira@example.com
+      - Marcos Pereira
+      - me@gmail.com
+      - vlcaslcaodo@gmail.com
+      - gmoekwqodkqk@hotmail.com
+      - ovkaodkwoadkwo@gmail.com
+      - dmadowadaw@gmail.com
+      - voce e Navio pessimo
+      - voce e
+      - vfce e petsimo
+      - voce e pessimo
+      - Você é Pessimo
+      - Pássaro esse chatbot e uma merda
+      - chatbot e uma merda
+      - esso chwtbot e uma merda
+      - esse chatbot e uma Fezes
+      - uma merda e esse chatbot
+      - este chatbot e merda
+      - Qual é o endereço da clínica ?
+      - Onde fica a clínica ?
+      - Endereço da clínica ?
+      - Onde está localizada a clínica ?
+      - Pode me dar o endereço ?
+      - Onde vocês ficam ?
+      - Qual o endereço ?
+      - Onde é a clínica ?
+      - Onde posso encontrar a clínica ?
+      - Qual é a localização da clínica ?
+      - Onde vocês estão ?
+      - Qual o endereço da clínica ?
+      - Onde fica ?
+      - Endereço, por favor
+      - Onde localiza-se a clínica ?
+      - Pode informar o endereço ?
+      - Onde vocês estão localizados ?
+      - Qual é o endereço de vocês ?
+      - Onde fica a clínica de vocês ?
+      - Onde é o consultório ?
+      - Qual a localização ?
+      - Onde posso encontrar vocês ?
+      - Qual é o endereço ?
+      - Onde é a localização ?
+      - Onde fica o consultório ?
+      - Endereço da clínica, por favor
+      - Onde fica a sede de vocês ?
+      - Qual o endereço do consultório ?
+      - Onde está a clínica ?
+      - Pode me informar o endereço ?
+      - Onde fica a clínica localizada ?
+      - Qual o endereço da unidade ?
+      - Onde vocês atendem ?
+      - Onde está localizada a clínica de vocês ?
+      - Qual é o endereço do local ?
+      - Onde fica a clínica mesmo ?
+      - Endereço, por gentileza
+      - Onde encontro a clínica ?
+      - Qual a localização da clínica ?
+      - Onde está o consultório ?
+      - Pode me dizer o endereço ?
+      - Onde vocês estão situados ?
+      - Qual o endereço para ir à clínica ?
+      - Onde fica a clínica de atendimento ?
+      - Onde é o endereço ?
+      - Qual é o local da clínica ?
+      - Onde posso achar a clínica ?
+      - Onde está localizada ?
+      - Qual o endereço completo ?
+      - Quais planos de saúde vocês aceitam ?
+      - Que convênios são aceitos ?
+      - Vocês atendem por plano de saúde ?
+      - Quais são os planos aceitos ?
+      - Aceitam meu plano de saúde ?
+      - Vocês trabalham com convênios ?
+      - Quais convênios vocês aceitam ?
+      - Aceitam quais planos ?
+      - Meu plano é aceito ?
+      - Quais planos vocês atendem ?
+      - Quais são os convênios aceitos ?
+      - Aceitam plano de saúde ?
+      - Vocês atendem meu convênio ?
+      - Quais planos a clínica aceita ?
+      - Meu convênio é aceito ?
+      - Quais são os planos de saúde aceitos ?
+      - Vocês aceitam convênio ?
+      - Aceitam meu plano ?
+      - Quais convênios são aceitos ?
+      - Trabalham com planos de saúde ?
+      - Quais planos vocês aceitam ?
+      - Aceitam quais convênios ?
+      - Meu plano de saúde é aceito ?
+      - Vocês aceitam meu plano de saúde ?
+      - Quais planos de saúde atendem ?
+      - Quais convênios a clínica aceita ?
+      - Vocês trabalham com meu convênio ?
+      - Quais são os planos aceitos pela clínica ?
+      - Meu plano é aceito aí ?
+      - Aceitam meu convênio ?
+      - Quais convênios vocês trabalham ?
+      - Vocês aceitam quais planos de saúde ?
+      - Quais planos são aceitos ?
+      - Meu convênio é válido aí ?
+      - Aceitam convênio ?
+      - Quais serviços a clínica oferece ?
+      - Que especialidades vocês têm ?
+      - Quais são os médicos disponíveis ?
+      - Quais serviços vocês fornecem ?
+      - Quais tratamentos a clínica oferece ?
+      - Que médicos atendem na clínica ?
+      - Quais são as especialidades médicas disponíveis ?
+      - Quais serviços estão disponíveis ?
+      - Quais são os profissionais da clínica ?
+      - Quais serviços a clínica possui ?
+      - Que tipos de atendimento vocês oferecem ?
+      - Quais médicos trabalham na clínica ?
+      - Quais são os serviços disponíveis ?
+      - Quais especialidades médicas vocês têm ?
+      - Quais serviços vocês oferecem ?
+      - Que médicos estão disponíveis ?
+      - Quais são os serviços da clínica ?
+      - Quais tratamentos vocês têm ?
+      - Quais especialidades estão disponíveis ?
+      - Quais profissionais atendem na clínica ?
+      - Quais são os serviços oferecidos ?
+      - Que tipos de serviços vocês têm ?
+      - Quais médicos atendem aí ?
+      - Quais são os serviços disponíveis na clínica ?
+      - Quais especialidades vocês oferecem ?
+      - Quais serviços a clínica disponibiliza ?
+      - Que médicos trabalham aí ?
+      - Quais são os tratamentos disponíveis ?
+      - Quais serviços médicos vocês têm ?
+      - Quais especialidades médicas estão disponíveis ?
+      - Quais serviços vocês têm ?
+      - Que tipos de tratamentos vocês oferecem ?
+      - Quais médicos estão na clínica ?
+      - Quais são os serviços que vocês oferecem ?
+      - Quais especialidades vocês têm disponíveis ?
+      - Quais serviços posso encontrar na clínica ?
+      - Que médicos atendem nessa clínica ?
+      - Quais são os serviços prestados ?
+      - Quais tratamentos a clínica disponibiliza ?
+      - Quais serviços vocês oferecem na clínica ?
+      - Quais especialidades médicas vocês possuem ?
+      - Quais serviços estão disponíveis na clínica ?
+      - Que médicos fazem parte da equipe ?
+      - Quais são os serviços oferecidos pela clínica ?
+      - Quais tratamentos vocês oferecem ?
+      - Quais especialidades médicas estão na clínica ?
+      - Que tipos de serviços médicos vocês têm ?
+      - Quais são os serviços médicos disponíveis ?
+      - Quais especialidades vocês possuem ?
+      - Gostaria de saber quais serviços a clínica oferece aos pacientes
+      - Poderia me informar quais são as especialidades médicas disponíveis ?
+      - Quais são as formas de pagamento ?
+      - Como posso pagar ?
+      - Quais métodos de pagamento vocês aceitam ?
+      - Como faço o pagamento ?
+      - Quais são os meios de pagamento disponíveis ?
+      - Posso pagar com cartão ?
+      - Aceitam cartão de crédito ?
+      - Quais cartões vocês aceitam ?
+      - Posso pagar em dinheiro ?
+      - Aceitam pagamento online ?
+      - Quais opções de pagamento existem ?
+      - Como posso efetuar o pagamento ?
+      - Quais são as opções de pagamento ?
+      - Posso pagar com débito ?
+      - Aceitam transferência bancária ?
+      - Quais formas de pagamento vocês oferecem ?
+      - Como posso efetuar o pagamento pela consulta ?
+      - Aceitam pagamento com cartão de crédito ou débito ?
+      - Quais são as formas de pagamento aceitas para o serviço ?
+      - Posso pagar com cartão de crédito parcelado ?
+      - Gostaria de saber se aceitam transferência bancária
+      - Quais meios de pagamento estão disponíveis para a consulta ?
+      - Como funciona o pagamento, quais são as opções ?
+      - Aceitam pagamento em dinheiro ou somente cartão ?
+      - Quais formas de pagamento vocês aceitam para o agendamento ?
+      - Posso pagar com cartão de débito ou crédito ?
+      - Poderia me informar se aceitam boleto bancário ?
+      - Quais são os meios de pagamento que posso utilizar ?
+      - Como funciona o processo de pagamento, quais as opções ?
+      - Aceitam pagamento em cartão ou somente em dinheiro ?
+      - Gostaria de saber quais cartões vocês aceitam
+      - Posso pagar pela consulta usando meu plano de saúde ?
+      - Aceitam pagamentos via aplicativos como PayPal ?
+      - Quais são as formas de pagamento disponíveis para o serviço ?
+      - Posso pagar com cartão virtual ou somente físico ?
+      - Aceitam pagamentos via QR code ou PIX ?
+      - Poderia me informar quais são as opções de pagamento ?
+      - Quais são os métodos de pagamento que vocês oferecem ?
+      - Posso pagar pela consulta online ?
+      - Aceitam pagamento por cartão de saúde ou benefício ?
+      - Como posso pagar pelo atendimento, quais são as opções ?
+      - Posso pagar em dinheiro ou somente cartão ?
+      - Gostaria de saber se aceitam pagamento parcelado
+      - Quais são as formas de pagamento aceitas para a consulta ?
+      - Posso efetuar o pagamento com transferência bancária ?
+      - Aceitam pagamento via aplicativos de pagamento ?
+      - Poderia me informar como posso pagar pelo serviço ?
+      - Aceitam pagamento antecipado pela consulta ?
+      - Como funciona o pagamento, quais opções estão disponíveis ?
+      - Posso pagar com cartão de alimentação ou refeição ?
+      - Aceitam pagamento via depósito bancário ?
+      - Quais são as formas de pagamento que posso utilizar ?
+      - É possível pagar com cartão de crédito ?
+      - Como que eu posso pagar ?
+      - Que jeito dá pra pagar ?
+      - Vocês aceitam cartão ?
+      - Dá pra pagar com cartão ?
+      - Aceita débito ?
+      - Posso pagar com crédito ?
+      - Quais as formas de pagar ?
+      - Como faço pra pagar ?
+      - Aceita PIX ?
+      - Como é o esquema de pagamento ?
+      - Dá pra pagar parcelado ?
+      - Aceita transferência ?
+      - Quais os jeitos de pagamento ?
+      - Posso pagar com app ?
+      - Vocês aceitam cheque ?
+      - Dá pra pagar com cartão virtual ?
+      - Poderia, por favor, fornecer os horários de funcionamento da clínica?
+      - Posso saber os horários em que a clínica opera?
+      - Gostaria de conhecer os horários oficiais de abertura da clínica
+      - Por favor, informe-me sobre os horários de operação da clínica
+      - Poderia me dizer quando a clínica está aberta para pacientes?
+      - Estou buscando informações sobre os horários de funcionamento da clínica
+      - Gentileza me informar os horários em que a clínica está aberta
+      - Você poderia fornecer o horário diário da clínica?
+      - Por favor, me avise sobre os horários de abertura e fechamento da clínica
+      - Poderia me dar detalhes sobre os horários de serviço da clínica?
+      - Tenho interesse em saber os horários oficiais de trabalho da clínica
+      - Poderia me informar o horário da clínica para hoje?
+      - Poderia, por favor, me dizer os horários em que a clínica está aberta?
+      - Agradeceria informações referentes aos horários de abertura da clínica
+      - Por favor, forneça-me os horários operacionais da clínica
+      - Poderia me informar quando a clínica está disponível para consultas?
+      - Posso ter os horários comerciais da clínica?
+      - Gentileza me informar sobre os horários em que a clínica está aberta
+      - Gostaria de descobrir os horários de atendimento da clínica
+      - Poderia, por favor, me dizer o cronograma da clínica para esta semana?
+      - Por favor, informe-me sobre os horários durante os quais posso visitar a clínica
+      - Você se importaria de fornecer os horários de abertura da clínica?
+      - Estou solicitando informações sobre os horários de trabalho da clínica
+      - Poderia me orientar sobre os horários de operação da clínica?
+      - Posso saber os horários em que a clínica está acessível?
+      - Por favor, informe-me sobre os horários operacionais diários da clínica
+      - Agradeceria saber quando a clínica está aberta para pacientes
+      - Poderia, por favor, fornecer detalhes sobre os horários de abertura da clínica?
+      - Você poderia me dizer os horários da clínica para hoje?
+      - Gentileza me informar o cronograma das operações da clínica
+      - Estou interessado nos horários oficiais de serviço da clínica
+      - Por favor, forneça informações sobre quando a clínica está aberta
+      - Poderia me informar sobre os horários comerciais da clínica?
+      - Posso saber os horários durante os quais a clínica está operacional?
+      - Gostaria de descobrir os horários de abertura e fechamento da clínica
+    

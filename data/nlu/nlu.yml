@@ -1,0 +1,519 @@
+version: "3.1"
+
+nlu:
+
+  - intent: perguntar_dias_livres
+    examples: |
+      - Quais os horários disponíveis?
+      - Quais são os próximos horários livres?
+      - Quais são os próximos horários disponiveis?
+      - Quais são os próximos horários livres ?
+      - Quais são os próximos horários?
+      - Quais são os próximos horários?
+      - Quais são os próximos horários disponiveis?
+      - Quais são os próximos horários?
+      - Quais são os próximos horários livres?
+      - Quais são os próximos horários?
+      - Quais dias vocês têm vaga?
+      - Que dias posso agendar?
+      - Tem horário livre essa semana?
+      - Quais são os dias disponíveis?
+      - Quando tem consulta disponível?
+      - Quais horários estão abertos?
+      - Me diga os dias livres
+      - Quero saber os horários disponíveis
+      - Quando posso marcar?
+      - Tem disponibilidade essa semana?
+      - Quando vocês têm vaga?
+      - Quais são os horários para agendamento?
+      - Tem vaga essa semana?
+      - Quais dias vocês atendem?
+      - Quais os horários de atendimento disponíveis?
+      - Quando posso agendar uma consulta?
+      - Quais dias estão livres?
+      - Que dia posso agendar?
+      - Tem consulta disponível hoje?
+      - Tem horário livre hoje?
+      - Qual o próximo horário?
+      - Qual a próxima disponibilidade?
+      - Me diz quando posso agendar
+      - Quando posso marcar um horário?
+      - Qual a próxima vaga?
+      - Qual o primeiro horário livre?
+      - Quando há disponibilidade?
+      - Quando vocês têm horários livres?
+      - Qual o próximo dia disponível?
+      - Me diga os dias que têm vaga
+      - Tem atendimento disponível quando?
+      - Em quais dias posso ser atendido?
+      - Tem horário aberto amanhã?
+      - Tem vaga nos próximos dias?
+      - Quando vocês estão disponíveis?
+      - Tem agendamento para hoje?
+      - Posso marcar em qual dia?
+      - Que horário está disponível?
+      - Quais horários vocês têm?
+      - Qual o próximo horário de consulta?
+      - Quero saber os próximos horários
+      - Tem disponibilidade de horário?
+      - Tem consulta amanhã?
+      - Qual horário posso agendar?
+      - Qual o próximo dia para consulta?
+      - Qual o horário mais próximo disponível?
+      - Quando posso fazer o agendamento?
+      - Quais horários você tem pra marcar?
+      - Quais os dias com horário livre?
+      - Quando posso encaixar minha consulta?
+      - Tem vaga pra agendar quando?
+      - Que horários têm para marcar?
+      - Quando tem horário?
+      - Tem algum horário ainda?
+      - Quais dias estão com vaga?
+      - Quando é possível agendar?
+      - Quais os dias úteis disponíveis?
+      - Tem algum horário sobrando?
+      - Em que dia posso agendar?
+      - Tem horário amanhã?
+      - Tem horário nesta semana?
+      - Quais horários ainda estão abertos?
+      - Horários livres disponíveis?
+      - Tem disponibilidade amanhã?
+      - Que horários posso escolher?
+      - Quando consigo horário?
+      - Quando há horário vago?
+      - Quando tem espaço na agenda?
+      - Quais horários estão vagos?
+      - Qual a disponibilidade dessa semana?
+      - Pode me informar os dias disponíveis?
+      - Quero saber quando posso marcar
+      - Tem agenda livre quando?
+      - Quando posso marcar uma consulta?
+      - Tem agenda essa semana?
+      - Que dia posso ir ao consultório?
+      - Qual dia está livre?
+      - Pode me passar os dias com vaga?
+      - Tem espaço na agenda?
+      - Qual a próxima data de atendimento?
+      - Qual é o primeiro horário que vocês têm?
+      - Tem vaga hoje ou amanhã?
+      - Qual o dia mais próximo para agendar?
+      - Horário livre pra consulta?
+      - Tem horário pra encaixe?
+      - Tem disponibilidade essa semana pra marcar?
+      - Quais dias estão abertos pra consulta?
+      - Quando vocês têm horário?
+      - Qual a primeira data disponível?
+      - Me mostra os horários pra marcar
+      - Tem agendamento pro fim de semana?
+      - Posso saber os dias com vaga?
+      - Tem alguma hora livre?
+      - Que dias você tem horário?
+      - Dá pra agendar pra quando?
+      - Quero ver os horários livres
+      - Lista de horários disponíveis
+      - Quando posso consultar?
+      - Tem agendamento ainda hoje?
+      - Quais dias consigo marcar?
+  
+  - intent: confirmando_consulta
+    examples: |
+      - Quero confirmar minha consulta
+      - Quero confirmar minha consulta
+      - Quero confirmar minha consulta
+      - Quero confirmar minha consulta
+      - Quero confirmar minha consulta
+      - Quero confirmar minha consulta
+      - Quero confirmar minha consulta
+      - Quero confirmar minha consulta
+      - Quero confirmar minha consulta
+      - Estou confirmando a consulta
+      - Gostaria de confirmar a consulta
+      - Consulta confirmada?
+      - Quero confirmar o horário da consulta
+      - Desejo confirmar minha presença
+      - Só quero confirmar o agendamento
+      - Está confirmada minha consulta?
+      - Posso confirmar a consulta?
+      - Preciso confirmar a consulta marcada
+      - Estou aqui para confirmar minha consulta
+      - Vim confirmar meu atendimento
+      - Confirma minha consulta, por favor
+      - Quero saber se está confirmada minha consulta
+      - Confirmar consulta
+      - Só confirmando a consulta
+      - Quero confirmar o dia da consulta
+      - Preciso confirmar o atendimento
+      - Estou confirmando o horário
+      - Gostaria de saber se está confirmada minha presença
+      - Está confirmada minha ida?
+      - Confirmando o agendamento
+      - Está mantida minha consulta?
+      - Confirmar minha ida ao consultório
+      - Confirmar minha vinda
+      - A consulta continua marcada?
+      - Confirmar horário da consulta
+      - Estou confirmando a presença
+      - Confirmar presença na consulta
+      - Gostaria de confirmar meu horário
+      - Desejo confirmar o atendimento
+      - A consulta segue confirmada?
+      - Posso confirmar meu agendamento?
+      - Minha consulta foi confirmada?
+      - Consulta está confirmada mesmo?
+      - A consulta foi mantida?
+      - Está confirmado o horário?
+      - Confirmar minha consulta médica
+      - Só quero confirmar que está tudo certo
+      - Consulta segue confirmada?
+      - Está tudo certo com o horário?
+      - A data da consulta está confirmada?
+      - Confirmando que estarei presente
+      - Confirmar agendamento
+      - Só confirmando o horário
+      - Está confirmado o atendimento?
+      - A consulta de hoje está confirmada?
+      - A de amanhã está confirmada?
+      - Quero confirmar o agendamento
+      - Confirmar data e horário
+      - Estou aqui pra confirmar o dia
+      - Só confirmar minha consulta
+      - Desejo confirmar data e horário
+      - Confirma minha presença?
+      - Consulta marcada está confirmada?
+      - Pode confirmar o horário?
+      - Confirmar comparecimento
+      - Confirmar compromisso médico
+      - Confirmar a hora da minha consulta
+      - Confirmação do atendimento
+      - Confirmação do horário
+      - Posso saber se minha consulta foi confirmada?
+      - Pode confirmar pra mim?
+      - Está confirmada a presença?
+      - Confirmando comparecimento
+      - Confirmando agendamento da consulta
+      - Só pra confirmar o atendimento
+      - Confirmação da presença na consulta
+      - Confirmação do que foi marcado
+      - Quero garantir que está confirmado
+      - Posso confirmar agora?
+
+  - intent: cancelar_consulta
+    examples: |
+      - Quero cancelar minha consulta
+      - Quero cancelar minha consulta
+      - Quero cancelar minha consulta
+      - Quero cancelar minha consulta
+      - Quero cancelar minha consulta
+      - Quero cancelar minha consulta
+      - Quero cancelar minha consulta
+      - Quero cancelar minha consulta
+      - Quero cancelar minha consulta
+      - Desejo cancelar o atendimento
+      - Preciso cancelar o agendamento
+      - Pode cancelar minha consulta?
+      - Quero desmarcar minha consulta
+      - Gostaria de cancelar a consulta marcada
+      - Preciso desmarcar o atendimento
+      - Cancele meu horário, por favor
+      - Preciso cancelar o horário
+      - Desejo desmarcar meu horário
+      - Pode cancelar meu agendamento?
+      - Cancele a consulta
+      - Quero tirar meu nome da agenda
+      - Preciso remover o agendamento
+      - Quero anular minha consulta
+      - Pode excluir minha consulta?
+      - Não poderei comparecer à consulta
+      - Não vou conseguir ir à consulta
+      - Quero desmarcar
+      - Preciso cancelar o que foi marcado
+      - Me ajuda a cancelar minha consulta
+      - Cancele o que está agendado
+      - Quero desfazer o agendamento
+      - Preciso desfazer a consulta
+      - Pode tirar meu horário da agenda?
+      - Cancele minha presença
+      - Desejo cancelar o compromisso
+      - Agendamento deve ser cancelado
+      - Desmarcar o horário agendado
+      - Quero cancelar o compromisso médico
+      - Consulta precisa ser cancelada
+      - Quero remover o agendamento
+      - Cancele tudo que marquei
+      - Consulta deve ser desmarcada
+      - Preciso cancelar a ida ao consultório
+      - Cancelar o atendimento
+      - Cancelamento de consulta
+      - Tive um imprevisto, preciso cancelar
+      - Consulta será cancelada
+      - Pode desmarcar o que marquei?
+      - Cancele imediatamente
+      - Gostaria de cancelar
+      - Desmarcar agendamento
+      - Preciso desmarcar o que marquei
+      - Remover consulta da agenda
+      - Estou cancelando a consulta
+      - Gostaria de cancelar o que marquei
+      - Quero desistir do atendimento
+      - Me ajuda a desmarcar
+      - Desmarque tudo que tiver pra mim
+      - Quero tirar a consulta da agenda
+      - Consulta agendada deve ser cancelada
+      - Desmarcar horário
+      - Consulta marcada precisa ser desfeita
+      - Pode cancelar a marcação?
+      - Preciso eliminar esse agendamento
+      - Me retire da lista de atendimentos
+      - Cancelamento do horário marcado
+      - Desmarcar atendimento
+
+
+  - intent: marcar_consulta
+    examples: |
+      - Quero marcar uma consulta.
+      - Preciso de uma consulta.
+      - Quero agendar uma consulta.
+      - Quero uma consulta.
+      - Como marcar uma consulta?
+      - Quero marcar consulta.
+      - Preciso agendar uma consulta.
+      - Gostaria de agendar uma consulta.
+      - Quero fazer uma consulta.
+      - Agendar uma consulta, por favor.
+      - Quero consulta com um médico.
+      - Quero uma consulta urgente.
+      - Como agendo uma consulta?
+      - Preciso de uma consulta hoje.
+      - Quero marcar para amanhã.
+      - Como posso marcar uma consulta?
+      - Quero marcar uma consulta agora.
+      - Quero uma consulta com psicólogo.
+      - Como faço para agendar consulta?
+      - Quero uma consulta para amanhã.
+      - Quero consulta com psiquiatra.
+      - Quero marcar uma consulta 
+      - Marcar uma consulta, por favor.
+      - Agendar uma consulta 
+      - Preciso de uma consulta com psiquiatra.
+      - Quero marcar uma consulta 
+      - Quero marcar uma consulta 
+      - Quero uma consulta urgente 
+      - Como posso marcar consulta 
+      - Quero agendar uma consulta 
+      - Como faço para marcar consulta?
+      - Quero marcar consulta 
+      - Preciso agendar uma consulta
+      - Quero uma consulta
+      - Preciso de uma consulta com médico.
+      - Quero marcar uma consulta
+      - Quero uma consulta com o medico.
+      - Quero marcar consulta 
+      - Quero uma consulta, como agendar?
+      - Preciso agendar uma consulta.
+      - Quero marcar uma consulta já.
+      - Como agendar uma consulta com você?
+      - Quero uma consulta
+      - Quero marcar consulta
+      - Quero marcar uma consulta
+      - Preciso marcar consulta urgente.
+      - Como agendar uma consulta 
+      - Quero uma consulta 
+      - Quero marcar uma consulta 
+      - Como faço para agendar uma consulta?
+      - Quero agendar uma consulta 
+      - Quero marcar uma consulta
+      - Quero marcar consulta 
+      - Quero marcar consulta 
+      - Quero uma consulta
+      - Quero marcar consulta para segunda-feira.
+      - Preciso de uma consulta
+      - Quero agendar uma consulta 
+      - Quero marcar consulta 
+      - Como posso agendar uma consulta?
+      - Preciso marcar uma consulta 
+      - Quero agendar uma consulta 
+      - Quero uma consulta com psiquiatra.
+      - Quero uma consulta
+      - Quero marcar uma consulta com psicólogo.
+      - Quero marcar uma consulta 
+      - Quero marcar uma consulta com médico.
+      - Quero uma consulta já.
+      - Quero agendar uma consulta 
+      - Quero uma consulta urgente
+      - Como posso agendar uma consulta
+      - Quero marcar consulta 
+      - Quero uma consulta 
+      - Quero marcar uma consulta 
+      - Quero marcar consulta com médico.
+      - Quero marcar consulta 
+      - Quero marcar consulta 
+      - Quero uma consulta 
+      - Preciso de uma consulta 
+      - Quero uma consulta 
+      - Quero marcar consulta 
+      - Quero marcar consulta agora
+      - Quero agendar uma consulta já.
+      - Como agendar uma consulta 
+      - Quero marcar consulta
+      - Quero uma consulta 
+      - Preciso agendar uma consulta 
+      - Quero uma consulta 
+      - Quero agendar uma consulta 
+      - Como posso marcar uma consulta
+      - Quero agendar consulta 
+      - Quero marcar uma consulta 
+      - Quero uma consulta
+      - Quero marcar consulta
+      - Quero saber os horários para marcar consulta.
+      - Quero marcar uma consulta 
+      - Quero marcar consulta 
+      - Quero marcar uma consulta
+      - Quero marcar uma consulta
+      - Quero agendar consulta
+      - Quero uma consulta de emergência
+      - Quero saber como agendar uma consulta
+      - Quero agendar uma consulta 
+      - Como faço para agendar uma consulta 
+      - Quero agendar consulta 
+      - Quero uma consulta para amanhã
+      - Quero saber se posso marcar uma consulta
+      - Quero marcar uma consulta 
+      - Quero marcar uma consulta 
+      - Quero marcar uma consulta 
+      - Quero marcar consulta com urgência
+      - Como faço para agendar uma consulta
+      - Quero marcar uma consulta
+      - Quero uma consulta 
+      - Quero uma consulta
+      - Quero agendar uma consulta 
+      - Quero uma consulta urgente 
+      - Quero agendar uma consulta 
+      - Quero uma consulta urgente
+      - Quero marcar consulta 
+      - Quero agendar uma consulta 
+      - Quero agendar uma consulta 
+      - Quero agendar uma consulta com psiquiatra.
+      - Quero marcar uma consulta 
+      - Quero uma consulta
+      - Quero agendar uma consulta 
+      - Quero agendar consulta com médico 
+      - Quero marcar uma consulta
+      - Quero marcar uma consulta
+      - Quero marcar uma consulta 
+      - Quero agendar uma consulta 
+      - Quero saber como posso marcar uma consulta 
+      - Quero marcar uma consulta
+      - Quero marcar uma consulta 
+      - Quero uma consulta
+      - Quero uma consulta 
+      - Quero saber como agendar uma consulta 
+      - Quero agendar uma consulta 
+      - Quero marcar uma consulta 
+      - Quero marcar uma consulta 
+      - Quero agendar uma consulta urgente.
+      - Quero agendar consulta 
+
+  - intent: remarcar_consulta
+    examples: |
+      - Quero remarcar minha consulta
+      - Desejo remarcar o atendimento
+      - Preciso remarcar a consulta
+      - Quero mudar o horário da minha consulta
+      - Preciso reagendar a consulta
+      - Quero reagendar minha consulta
+      - Preciso trocar a consulta de horário
+      - Dá pra remarcar a consulta?
+      - Pode remarcar pra mim?
+      - Gostaria de remarcar
+      - Quero reagendar meu atendimento
+      - Desejo trocar o horário da minha consulta
+      - Tem como remarcar?
+      - Preciso alterar o agendamento
+      - Quero mudar o agendamento
+      - Pode reagendar a consulta?
+      - Como faço para remarcar?
+      - Quero remarcar o agendamento
+      - Preciso reagendar
+      - Preciso remarcar meu agendamento
+      - Como posso remarcar minha consulta?
+      - Preciso remarcar o horário
+      - Quero trocar a hora da consulta
+      - Quero alterar a consulta marcada
+      - Preciso de um novo horário
+      - Desejo reagendar o horário
+      - Quero uma nova hora para minha consulta
+      - Quero fazer uma alteração na consulta
+      - Preciso remarcar com o médico
+      - Gostaria de alterar o horário da consulta
+      - Remarcar consulta
+      - Trocar o horário da consulta
+      - Quero um horário diferente
+      - Quero mudar minha consulta de horário
+      - Posso remarcar?
+      - Como faço pra reagendar?
+      - Quero reagendar meu horário
+      - Queria mudar a consulta
+      - Me ajuda a remarcar?
+      - Tenho que remarcar a consulta
+      - Consulta precisa ser remarcada
+      - Me oriente como remarcar
+      - Como remarcar meu atendimento?
+      - Remarcação da consulta, por favor
+      - Preciso mudar minha consulta
+      - Tenho que reagendar a consulta
+      - Me ajuda a alterar o agendamento
+      - Remarcação necessária
+      - Agendamento precisa ser alterado
+      - Desejo novo horário
+      - Trocar o agendamento
+      - Quero remarcar sem mudar o médico
+      - Preciso remarcar o mesmo atendimento
+      - Tenho que mudar o horário da consulta
+      - Me ensina como remarcar
+      - Queria remarcar a consulta que já tenho
+      - Consulta marcada precisa ser alterada
+      - Remarcar horário
+      - Quero alterar minha consulta
+      - Pode remarcar meu atendimento?
+      - Preciso remarcar com urgência
+      - Como remarcar o que já estava agendado?
+      - Agendamento precisa ser remarcado
+      - Desejo remarcar
+      - Reagendar a consulta marcada
+      - Gostaria de outro horário para minha consulta
+      - Pode trocar a hora da minha consulta?
+      - Gostaria de reagendar
+      - Consulta precisa ser remarcada
+      - Me informe como remarcar
+      - Me ajuda a reagendar
+      - Preciso de ajuda para remarcar
+      - Como faço para mudar meu horário?
+      - Quero mudar meu atendimento
+      - Tenho que trocar a hora da consulta
+      - Gostaria de fazer uma remarcação
+      - Posso alterar meu horário?
+      - Remarcar o atendimento
+      - Consulta marcada precisa ser remarcada
+      - Quero alterar o horário da consulta
+      - Me dá outro horário
+      - Quero outro horário
+      - Preciso mudar o que já agendei
+      - Preciso remarcar minha visita médica
+      - Pode reagendar pra outro horário?
+      - Quero mudar o horário que marquei
+      - Tive um imprevisto e preciso remarcar
+      - Dá pra remarcar?
+      - Como remarco minha consulta?
+      - Posso mudar minha consulta?
+      - Remarcação de atendimento
+      - Mudar o horário da consulta
+      - Agendamento será remarcado
+      - Pretendo remarcar minha consulta
+      - Gostaria de trocar o horário agendado
+      - Necessito remarcar
+      - Desejo mudar o horário marcado
+      - Quero modificar o horário da consulta
+      - Consulta marcada será remarcada
+      - Pode alterar minha consulta?
+      - Estou tentando remarcar
+      - Estou precisando remarcar

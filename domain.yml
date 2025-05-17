@@ -1,0 +1,274 @@
+
+version: '3.1'
+actions:
+  - action_add_event
+  - action_store_feedback
+  - action_salvar_cadastro
+  - action_custom_fallback
+  - action_default_fallback
+  - action_show_buttons
+  - action_find_free_slots
+  - action_find_slots_for_specific_date
+  - action_modify_event_form
+  - action_delete_event_form
+  - validate_event_form
+  - validate_delete_event_form
+  - validate_modify_event_form
+  - validate_cadastro_form
+  - validate_confirm_form
+  - action_reset_all
+  - action_transferir_atendente
+  - action_provide_price_and_reset_slot
+  - action_out_of_scope
+  - action_ask_event_form_especialista
+  - action_ask_event_form_profissional
+  - action_reset_slot_time
+  - action_deactivate_loop
+  - action_ask_modify_event_form_event_id
+  - action_ask_delete_event_form_event_id
+  - action_confirm_appointment
+  - action_ticket_receita
+  - action_chama_gpt
+
+
+entities:
+  - time
+  - especialista
+
+intents:
+- confirmando_consulta:
+    use_entities: []
+- stop:
+    use_entities: []
+- cancelar_consulta:
+    use_entities: []
+- chama_gpt:
+    use_entities: []
+- marcar_consulta:
+    use_entities: []
+- perguntar_dias_livres:
+    use_entities: []
+- remarcar_consulta:
+    use_entities: []
+- solicitar_receita:
+    use_entities: []
+- transferir_atendente:
+    use_entities: []
+- concordancia:
+    use_entities: []
+- negacao:
+    use_entities: []
+- preco_consulta:
+    use_entities: []
+
+slots:
+  medicoId:
+    type: text
+    influence_conversation: False
+    mappings:
+    - type: custom
+      not_intent: [transferir_atendente]
+  data_agendamento:
+    type: text
+    influence_conversation: True
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: event_form
+        requested_slot: data_agendamento
+  time:
+    type: text
+    influence_conversation: False
+    mappings:
+    - type: from_entity
+      entity: time
+      conditions:
+      - active_loop: event_form
+        requested_slot: time
+      - active_loop: modify_event_form
+        requested_slot: time
+      not_intent: [transferir_atendente]
+  nome:
+    type: text
+    influence_conversation: False
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: cadastro_form
+        requested_slot: nome
+  cpf:
+    type: text
+    influence_conversation: False
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: cadastro_form
+        requested_slot: cpf
+    - type: from_text
+      conditions:
+      - active_loop: event_form
+        requested_slot: cpf
+      not_intent: [transferir_atendente]
+    - type: from_text
+      conditions:
+      - active_loop: modify_event_form
+        requested_slot: cpf
+      not_intent: [transferir_atendente]
+    - type: from_text
+      conditions:
+      - active_loop: delete_event_form
+        requested_slot: cpf
+      not_intent: [transferir_atendente]
+    - type: from_text
+      conditions:
+      - active_loop: confirm_event_form
+        requested_slot: cpf
+      not_intent: [transferir_atendente]
+  free_slots:
+    type: list
+    influence_conversation: False
+    mappings:
+    - type: custom
+  event_id:
+    type: text
+    influence_conversation: False
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: modify_event_form
+        requested_slot: event_id
+      not_intent: [transferir_atendente]
+    - type: from_text
+      conditions:
+      - active_loop: delete_event_form
+        requested_slot: event_id
+      not_intent: [transferir_atendente]
+  fallback_count:
+    type: float
+    influence_conversation: False
+    initial_value: 0.0
+    mappings:
+    - type: custom
+  event_completed:
+    type: bool
+    influence_conversation: True
+    initial_value: False
+    mappings:
+    - type: custom
+  event_modify_completed:
+    type: bool
+    influence_conversation: True
+    initial_value: False
+    mappings:
+    - type: custom
+  event_delete_completed:
+    type: bool
+    influence_conversation:  True
+    initial_value: False
+    mappings:
+    - type: custom
+  form_completed:
+    type: bool
+    influence_conversation: True
+    initial_value: False
+    mappings:
+    - type: custom
+  login_sucess:
+    type: bool
+    influence_conversation: True
+    initial_value: False
+    mappings:
+    - type: custom
+  cpf_validate:
+    type: bool
+    influence_conversation: True
+    initial_value: False
+    mappings:
+    - type: custom
+  especialista:
+    type: text
+    influence_conversation: False
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: event_form
+        requested_slot: especialista
+      not_intent: [transferir_atendente]
+  profissional:
+    type: text
+    influence_conversation: False
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: event_form
+        requested_slot: profissional
+      not_intent: [transferir_atendente]
+forms:
+  event_form:
+    required_slots:
+    - cpf
+    - especialista
+    - profissional
+    - time
+    - data_agendamento
+  cadastro_form:
+    required_slots:
+    - nome
+    - cpf
+  modify_event_form:
+    required_slots:
+    - cpf
+    - event_id
+    - time
+  delete_event_form:
+    required_slots:
+    - cpf
+    - event_id
+  confirm_event_form:
+    required_slots:
+    - cpf
+
+responses:
+  utter_stop:
+  - text: Tudo bem... com o que posso te ajudar?
+  utter_ask_delete_event_form_cpf:
+  - text: Você poderia me passar seu CPF para que possamos continuar?
+  utter_ask_confirm_event_form_cpf:
+  - text: Para confirmarmos seu horário, você poderia digitar seu CPF? 
+  utter_ask_modify_event_form_cpf:
+  - text: Só para confirmar, você poderia digitar seu CPF? Preciso confirmar seu cadastro em nosso sistema
+  utter_ask_modify_event_form_time:
+  - text: Para qual data você gostaria de remarcar? Você pode perguntar os próximos dias livres, ou você escolhe um mês ou dia específico, que te mostro os horários disponíveis
+  utter_ask_rephrase:
+  - text: Ops, acho que não entendi. Você poderia repetir? 😁
+  utter_fail_sign:
+  - text: Desculpe não conseguimos te cadastrar em nosso sistema, parece que houve um erro. Tente novamente mais tarde!
+  utter_success_sign:
+  - text: Tudo certo! Voce foi cadastrado com sucesso! 🥳
+  utter_ask_event_form_cpf:
+  - text: Poderia me passar seu CPF para te identificar em nosso sistema?
+  utter_confirm_appointment:
+  - text: Deseja confirmar a data do seu agendamento?
+  utter_ask_event_form_time:
+  - text: Qual dia e horário ficam melhores pra você? Se quiser, pode perguntar os próximos horários disponíveis, ou você escolhe um mês ou dia específico, que te mostro os horários disponíveis
+
+  utter_ask_cadastro_form_nome:
+  - text: Se deseja agendar uma consulta em nossa clínica, me diga seu nome completo por favor 😁
+  utter_inform_form:
+  - text: Para usar dos nossos serviços você deve fazer um pequeno cadastro com a gente
+  utter_ask_cadastro_form_cpf:
+  - text: Prazer {nome}, pode me passar seu CPF? Vamos precisar dele também pra te localizarmos ou cadastrarmos em nosso sistema 😊
+  utter_verifica_cadastro:
+  - text: Só pra checar, você já tem cadastro com a gente?
+  utter_cancelar_consulta:
+  - text: Você deseja cancelar sua consulta agendada conosco? ☹️
+  utter_remarcar_consulta:
+  - text: Você deseja remarcar a data da consulta ?
+  utter_terminar_conversa:
+  - text: Mais alguma coisa que posso fazer por você hoje? 😊
+  utter_ask_feedback_form_feedback:
+  - text: Obrigado pela preferência! Que tal dar uma nota de 1 a 5 para o nosso papo de hoje? 🤩
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: False

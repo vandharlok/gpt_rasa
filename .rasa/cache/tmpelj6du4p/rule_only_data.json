@@ -1,0 +1,17 @@
+{
+  "rule_only_slots": [
+    "login_sucess",
+    "event_modify_completed",
+    "form_completed",
+    "event_completed",
+    "cpf_validate",
+    "event_delete_completed"
+  ],
+  "rule_only_loops": [
+    "modify_event_form",
+    "cadastro_form",
+    "confirm_event_form",
+    "delete_event_form",
+    "event_form"
+  ]
+}

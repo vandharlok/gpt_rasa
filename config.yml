@@ -1,0 +1,67 @@
+# https://rasa.com/docs/rasa/model-configuration/
+recipe: default.v1
+
+# Configuration for Rasa NLU.
+# https://rasa.com/docs/rasa/nlu/components/
+language: pt
+
+pipeline:
+- name: SpacyNLP
+  model: pt_core_news_sm
+  case_sensitive: false
+- name: SpacyTokenizer
+  case_sensitive: false
+- name: SpacyFeaturizer
+- name: CountVectorsFeaturizer
+  analyzer: "word"
+  lowercase: true
+- name: CountVectorsFeaturizer
+  analyzer: "char_wb"
+  min_ngram: 2
+  max_ngram: 4
+  lowercase: True
+  # the featurizer will select only the 1,000 most common terms based on their frequency in the training data.
+  #set the limit of unique tokens,the featurizer will build a vocabulary of only the most frequent terms
+- name: DIETClassifier
+  epochs: 100
+  unidirectional_encoder: false
+  transformer_size: 64
+  hidden_layers_sizes:
+    text: [128, 64]
+    label: [64]
+  drop_rate: 0.20
+  embedding_dimension: 64
+  number_of_transformer_layers: 2
+  number_of_attention_heads: 4
+  learning_rate: 0.0003
+  regularization_constant: 0.0005
+  batch_size: 32
+  early_stopping_patience: 5
+  constrain_similarities: true
+  loss_type: "cross_entropy"
+  random_seed: 1
+  tensorboard_log_directory: "./tensorboard/DIET"
+  tensorboard_log_level: epoch
+- name: FallbackClassifier
+  core_fallback_threshold: 0.9
+- name: DucklingEntityExtractor
+  url: http://172.17.0.1:8000
+  dimensions: ["time"]
+  locale: pt_BR
+  timezone: "America/Sao_Paulo"
+
+
+policies:
+- name: RulePolicy
+  core_fallback_threshold: 0.6
+  core_fallback_action_name: action_chama_gpt
+  enable_fallback_prediction: true
+  check_for_contradictions: true
+  tensorboard_log_directory: "./tensorboard/Policy"
+  tensorboard_log_level: epoch
+  restrict_rules: true
+
+
+
+
+assistant_id: 20241028-210249-mild-cream
